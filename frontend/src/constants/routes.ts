@@ -1,0 +1,33 @@
+export const APP_ROUTES = {
+  HOME: "/",
+  LOGIN: "/login",
+  SIGNUP: "/signup",
+  FORGOT_PASSWORD: "/forgot-password",
+  RESET_PASSWORD: "/reset-password",
+  VERIFY_OTP: "/verify-otp",
+  SELECT_ORGANIZATION: "/select-organization",
+  DASHBOARD: "/dashboard",
+  ADMIN: "/admin",
+  ADMIN_ORGANIZATION: "/admin/organization",
+  ADMIN_ROLES: "/admin/roles",
+  ADMIN_MEMBERS: "/admin/members",
+} as const;
+
+export const API_ROUTES = {
+  REGISTER: "/auth/register",
+  LOGIN: "/auth/login",
+  VERIFY_OTP: "/auth/verify-otp",
+  RESEND_OTP: "/auth/resend-otp",
+  FORGOT_PASSWORD: "/auth/forgot-password",
+  RESET_PASSWORD: "/auth/reset-password",
+  REFRESH: "/auth/refresh",
+  LOGOUT: "/auth/logout",
+  SWITCH_ORGANIZATION: "/auth/switch-organization",
+  ME: "/auth/me",
+  ORGANIZATIONS: "/organizations",
+  ORGANIZATIONS_CURRENT: "/organizations/current",
+  ADMIN_ROLES: "/admin/roles",
+  ADMIN_ROLE: (id: number) => `/admin/roles/${id}`,
+  ADMIN_MEMBERS: "/admin/members",
+  ADMIN_PERMISSIONS: "/admin/permissions",
+} as const;
